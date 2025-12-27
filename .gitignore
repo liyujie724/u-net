@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# Data and models (too large)
+data/
+checkpoints/
+checkpoints_boundary/
+*.pth
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test files
+test_dataset.py
+analyze_counting.py
+tune_counting.py
+
+# External repos
+yeaz-batcher-temp/
+yeaz-gui-temp/
